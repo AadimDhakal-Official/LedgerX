@@ -1,0 +1,38 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Local databases and backups (never commit personal finance data)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.ledgerx-backup
+*.bak
+backups/
+exports/
+
+# Build artifacts
+build/
+dist/
+
+# Local secrets and environment files
+.env
+.env.*
+*.pem
+*.key
+secrets/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
